@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+/* DevForge design language — dark, minimalist, professional.
+   Shared family tokens reused across DevForge, Sanad, Recall. */
+@theme {
+  --color-forge-bg: #0d0e12;
+  --color-forge-surface: #16171d;
+  --color-forge-border: #2e303a;
+  --color-forge-text: #c7c9d1;
+  --color-forge-heading: #f3f4f6;
+  --color-forge-muted: #8a8d99;
+  --color-forge-accent: #c084fc;
+  --color-forge-accent-soft: rgba(192, 132, 252, 0.12);
+
+  --font-sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, Consolas, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background-color: var(--color-forge-bg);
+  color: var(--color-forge-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
